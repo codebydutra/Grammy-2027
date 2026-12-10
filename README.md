@@ -1,0 +1,1 @@
+Esse projeto é um site informativo sobre o Grammy Awards 2027, desenvolvido por Lucas Gabriel Da Costa Dutra como atividade escolar utilizando: HTML5, CSS3 e Bootstrap 5. O objetivo é apresentar informações sobre a premiação, seus artistas, candidatos e principais categorias.
